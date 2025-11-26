@@ -19,43 +19,43 @@
 
                 <div>
                     <label for="given_name" class="block text-white font-semibold mb-1">*Given Name:</label>
-                    <input type="text" id="given_name" name="given_name" placeholder="Enter your given name..."
+                    <input type="text" id="given_name" name="given_name" placeholder="Ex: Juan."
                         class="custom-input w-full required-field">
                 </div>
 
                 <div>
                     <label for="surname" class="block text-white font-semibold mb-1">*Surname:</label>
-                    <input type="text" id="surname" name="surname" placeholder="Enter your surname..."
+                    <input type="text" id="surname" name="surname" placeholder="Ex: Dela Cruz"
                         class="custom-input w-full required-field">
                 </div>
 
                 <div>
                     <label for="middle_initial" class="block text-white font-semibold mb-1">Middle Initial:</label>
-                    <input type="text" id="middle_initial" name="middle_initial" placeholder="Enter your middle initial..."
+                    <input type="text" id="middle_initial" name="middle_initial" placeholder="Ex: A."
                         class="custom-input w-full">
                 </div>
 
                 <div>
                     <label for="suffix" class="block text-white font-semibold mb-1">Suffix:</label>
-                    <input type="text" id="suffix" name="suffix" placeholder="Enter your suffix... Ex. III, Jr., etc."
+                    <input type="text" id="suffix" name="suffix" placeholder="Ex. III, Jr., etc."
                         class="custom-input w-full">
                 </div>
 
                 <div class="sm:col-span-2">
                     <label for="address" class="block text-white font-semibold mb-1">*Address:</label>
-                    <input type="text" id="address" name="address" placeholder="Enter your full address..."
+                    <input type="text" id="address" name="address" placeholder="(House/Unit No., Street, Barangay, City/Municipality, Province, ZIP Code)"
                         class="custom-input w-full required-field">
                 </div>
 
                 <div>
                     <label for="email" class="block text-white font-semibold mb-1">*Email:</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email..."
+                    <input type="email" id="email" name="email" placeholder="Ex: name@gmail.com"
                         class="custom-input w-full required-field">
                 </div>
 
                 <div>
                     <label for="contact_number" class="block text-white font-semibold mb-1">*Contact Number:</label>
-                    <input type="tel" id="contact_number" name="contact_number" placeholder="Enter your contact number..."
+                    <input type="tel" id="contact_number" name="contact_number" placeholder="Ex: 09xx xxx xxxx"
                         class="custom-input w-full required-field">
                 </div>
 
